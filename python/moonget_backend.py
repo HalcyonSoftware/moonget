@@ -27,7 +27,7 @@ REPOS = CONFIG / "repos.json"
 INSTALLED = DATA / "installed.json"
 OFFICIAL_REPO = os.environ.get(
     "MOONGET_OFFICIAL_REPO",
-    "https://raw.githubusercontent.com/rlFedotovDev/moonget-repo/main/repo.json",
+    "https://raw.githubusercontent.com/HalcyonSoftware/moonget-repo/refs/heads/main/repo.json",
 )
 
 BANNER = """moonget 1.0 Beta - GitHub Release
@@ -383,7 +383,7 @@ def main(argv):
         if cmd == "help":
             help_text()
         elif cmd == "dev":
-            print("If you want to publish your app to moonget, follow these instructions: ")
+            print("Instructions here later")
         elif cmd == "ver":
             if len(argv) > 1 and argv[1] == "update":
                 print("moonget self-update is not configured yet. Install a newer release manually.")
