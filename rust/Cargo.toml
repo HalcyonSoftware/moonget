@@ -1,0 +1,10 @@
+[package]
+name = "moonget"
+version = "1.0.0"
+edition = "2021"
+description = "Rust terminal frontend for the moonget package manager"
+license = "MPL-2.0"
+
+[[bin]]
+name = "moonget"
+path = "src/main.rs"

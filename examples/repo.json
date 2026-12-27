@@ -1,0 +1,21 @@
+{
+  "name": "Example moonget repository",
+  "description": "Example repository index. Replace URLs and checksums before publishing.",
+  "packages": {
+    "hello-moonget": {
+      "version": "1.0.0",
+      "type": "file",
+      "url": "https://example.org/packages/hello-moonget",
+      "filename": "hello-moonget",
+      "size": 12345,
+      "sha256": "REPLACE_WITH_64_HEX_CHAR_SHA256"
+    },
+    "sample-assets": {
+      "version": "2.1.0",
+      "type": "tar",
+      "url": "https://example.org/packages/sample-assets.tar.gz",
+      "size": 500000,
+      "sha256": "REPLACE_WITH_64_HEX_CHAR_SHA256"
+    }
+  }
+}
